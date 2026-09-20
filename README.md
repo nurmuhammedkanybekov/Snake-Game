@@ -1,4 +1,4 @@
-# Modular Snake Game (MVC Architecture)
+# Snake Game (MVC Architecture)
 
 ## Project Overview
 
